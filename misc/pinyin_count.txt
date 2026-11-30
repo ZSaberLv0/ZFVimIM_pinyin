@@ -819,7 +819,7 @@ kaiguan 10
 kaiji 9
 kailang 2
 kaiqi 33
-kaishi 181
+kaishi 182
 kaixin 1
 kaizhi 1
 kakaishi 2
@@ -966,7 +966,7 @@ mohu 5
 mokuai 56
 momokuai 2
 momoren 1
-moni 16
+moni 17
 moren 190
 morenzhi 1
 morenzhiwei 1
@@ -1171,7 +1171,7 @@ ruanyingjian 2
 ruguo 21
 ruhe 157
 rui 2
-rukou 7
+rukou 8
 ruo 98 1
 ruogan 1
 ruru 1
@@ -1675,7 +1675,7 @@ yingshou 1
 yingwei 1
 yingwen 3
 yingxiang 4
-yingyong 23
+yingyong 24
 yingyu 1
 yinhao 3
 yinliang 28
@@ -1848,7 +1848,7 @@ zhezhebian 1
 zhezhezhong 1
 zhezhong 10
 zhi 108 38 3
-zhichi 310
+zhichi 311
 zhichu 1 1
 zhida 1
 zhidao 9
