@@ -260,7 +260,7 @@ cunqu 1
 cunzai 38
 cuo 2
 cuowu 27
-d 1277
+d 1278
 da 45 2 3
 dabao 6
 dacheng 5
@@ -1388,7 +1388,7 @@ tishi 28
 tixian 2
 tiyan 12
 tong 14 2
-tongbu 27
+tongbu 28
 tongchang 19
 tongdian 2 2
 tongguo 78
