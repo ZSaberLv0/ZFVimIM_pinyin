@@ -157,7 +157,7 @@ can 2
 cangku 1
 canjian 35
 cankao 2
-canshu 143
+canshu 144
 canyu 1
 canzhao 7
 caozuo 21
@@ -260,7 +260,7 @@ cunqu 1
 cunzai 38
 cuo 2
 cuowu 27
-d 1278
+d 1279
 da 45 2 3
 dabao 6
 dacheng 5
@@ -526,7 +526,7 @@ gengxin 140
 genju 50
 gensui 1
 gequ 149
-geshi 76
+geshi 78
 geshihua 5
 geshu 7
 gete 1
@@ -884,7 +884,7 @@ liangbei 1
 liangce 2
 liangdu 3
 liangge 5
-liangzhong 1
+liangzhong 2
 lianjie 11 2
 liantiao 2
 lianwang 1
@@ -1016,7 +1016,7 @@ nuan 1
 nuanchang 2
 nv 7
 nvpu 1
-o 15
+o 16
 ou 1
 pai 5 2
 paibi 1
@@ -1064,7 +1064,7 @@ po 1
 pobing 1
 pu 1
 putong 27
-qi 9 3
+qi 10 3
 qia 1
 qian 22
 qianduan 5
@@ -1081,7 +1081,7 @@ qianyi 7
 qianzai 19
 qici 2
 qidai 1
-qidong 102
+qidong 104
 qie 39 21
 qiege 44
 qiegeqie 1
@@ -1274,7 +1274,7 @@ shouci 16
 shoudao 15
 shoudong 6
 shouji 8
-shoujiduan 31
+shoujiduan 32
 shoujihao 4
 shouquan 4
 shouxian 2 2
@@ -1702,7 +1702,7 @@ yiti 2
 yitiao 1
 yitu 113
 yiwai 2 1
-yixia 117 16
+yixia 118 16
 yixie 14
 yiyang 4
 yiyou 5
@@ -1719,7 +1719,7 @@ yonghu 133
 yongli 1
 yongliang 1
 yongyu 39
-you 139 128 33 4
+you 139 129 33 4
 youbian 1 2
 youce 1
 youdai 1
