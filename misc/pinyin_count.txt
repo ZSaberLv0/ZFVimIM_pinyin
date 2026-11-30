@@ -525,7 +525,7 @@ gengshi 2
 gengxin 140
 genju 50
 gensui 1
-gequ 149
+gequ 150
 geshi 78
 geshihua 5
 geshu 7
@@ -1081,7 +1081,7 @@ qianyi 7
 qianzai 19
 qici 2
 qidai 1
-qidong 104
+qidong 105
 qie 39 21
 qiege 44
 qiegeqie 1
@@ -1351,7 +1351,7 @@ teding 12
 tehua 1
 tengxun 1
 tese 2
-teshu 26
+teshu 27
 texiao 3
 ti 3 1
 tian 9 3
