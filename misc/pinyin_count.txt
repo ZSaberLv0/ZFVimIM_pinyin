@@ -270,7 +270,7 @@ dagai 1
 dai 23 3 2
 daibiao 2
 dailing 1
-daima 26
+daima 27
 daiyou 1
 dajia 5
 dajian 1
@@ -1367,7 +1367,7 @@ tiaojian 8
 tiaojie 3
 tiaopei 1
 tiaopi 2
-tiaoshi 54
+tiaoshi 55
 tiaowu 11
 tiaozheng 41
 tiaozhuan 33
@@ -1588,7 +1588,7 @@ xishu 1
 xitong 38
 xiu 8 1
 xiufu 98
-xiugai 66
+xiugai 67
 xiwang 2
 xu 23
 xuan 5
