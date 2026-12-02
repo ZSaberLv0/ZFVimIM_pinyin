@@ -1367,7 +1367,7 @@ tiaojian 8
 tiaojie 3
 tiaopei 1
 tiaopi 2
-tiaoshi 50
+tiaoshi 52
 tiaowu 11
 tiaozheng 41
 tiaozhuan 33
@@ -1747,7 +1747,7 @@ yuancheng 2
 yuandian 17 6
 yuangong 1
 yuanli 1
-yuanma 4
+yuanma 5
 yuansheng 4
 yuanshi 3
 yuanshou 2
