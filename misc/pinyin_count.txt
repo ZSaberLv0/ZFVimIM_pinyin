@@ -1369,7 +1369,7 @@ tiaopei 1
 tiaopi 2
 tiaoshi 55
 tiaowu 11
-tiaozheng 41
+tiaozheng 42
 tiaozhuan 33
 ticai 1
 tice 9
@@ -1559,7 +1559,7 @@ xiexie 1
 xieyi 82
 xiha 1
 xihuan 2
-xijie 21
+xijie 22
 xin 30
 xinban 4
 xinbanben 7
