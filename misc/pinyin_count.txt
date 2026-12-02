@@ -1848,7 +1848,7 @@ zhezhebian 1
 zhezhezhong 1
 zhezhong 10
 zhi 108 39 3
-zhichi 315
+zhichi 316
 zhichu 1 1
 zhida 1
 zhidao 9
@@ -1895,6 +1895,7 @@ zhou 9
 zhouqi 10
 zhu 33 6 1
 zhuan 20 1
+zhuanfa 1
 zhuang 5
 zhuangban 1
 zhuangtai 73
