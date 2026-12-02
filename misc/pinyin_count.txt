@@ -1188,7 +1188,7 @@ se 6
 sen 1
 sha 5 4
 shan 3
-shanchu 29
+shanchu 30
 shang 38 1
 shangbanshen 2
 shangbao 45
