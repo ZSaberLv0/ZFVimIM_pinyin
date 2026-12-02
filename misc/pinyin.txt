@@ -133,6 +133,7 @@ beida 北大
 beifen 备份
 beihou 背后
 beijing 背景 北京
+beijixing 北极星
 beilou 北楼
 beimian 背面
 beiqiao 北桥

@@ -40,10 +40,11 @@ baomu 1
 baoxiang 35
 baozheng 1
 baozhuang 1
-bei 36 3
+bei 37 3 1
 beifen 1
 beihou 1
 beijing 27 1
+beijixing 2
 beimian 1
 beizhu 25
 ben 30
@@ -666,7 +667,7 @@ huqi 3
 hushi 1
 huxiang 3
 hyemian 1
-ji 79 9 3
+ji 80 9 3
 jia 19 4 1
 jiading 1
 jiage 1
@@ -688,6 +689,7 @@ jianjie 6
 jianpan 2
 jianrong 16
 jianshao 13
+jiansuo 1
 jianti 2
 jianting 3
 jianxiao 1
@@ -1563,7 +1565,7 @@ xijie 22
 xin 30
 xinban 4
 xinbanben 7
-xing 26 5
+xing 27 6
 xinggan 7
 xingge 6
 xinghao 11 1
@@ -1903,7 +1905,7 @@ zhuangxiu 1
 zhuanhua 1
 zhuanhuan 28
 zhuanjia 2
-zhuanli 1
+zhuanli 2
 zhuanma 11
 zhuanmen 1
 zhuanpan 2
