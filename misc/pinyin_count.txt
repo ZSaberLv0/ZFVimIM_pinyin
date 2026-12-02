@@ -963,7 +963,7 @@ mingxian 3
 mingzi 4
 mo 15 1
 mohu 5
-mokuai 56
+mokuai 58
 momokuai 2
 momoren 1
 moni 18
@@ -1338,7 +1338,7 @@ suoyi 1
 suoyin 8
 suoyou 55
 suozai 2
-suzhu 10
+suzhu 11
 ta 1
 tai 9 5 1
 tan 1
@@ -1356,7 +1356,7 @@ texiao 3
 ti 3 1
 tian 9 3
 tianchong 4
-tianjia 57
+tianjia 58
 tianqi 28
 tianru 2
 tianxie 2
