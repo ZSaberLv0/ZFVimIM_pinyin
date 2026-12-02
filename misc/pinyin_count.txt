@@ -219,7 +219,7 @@ chongfu 19
 chonggou 2
 chongqi 17
 chongshi 3
-chongtu 5
+chongtu 6
 chongxin 18
 choujian 1
 chu 16 1
@@ -846,7 +846,7 @@ kongge 3
 kongjian 14 1
 kongzhi 41
 kou 2 2
-ku 43 1
+ku 44 1
 kua 3
 kuai 1 2
 kuaisu 8
@@ -1587,7 +1587,7 @@ xiong 1
 xishu 1
 xitong 38
 xiu 8 1
-xiufu 97
+xiufu 98
 xiugai 66
 xiwang 2
 xu 23
