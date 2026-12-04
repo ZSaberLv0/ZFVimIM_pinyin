@@ -523,7 +523,7 @@ genggai 6 4
 genghao 2
 gengjia 6
 gengshi 2
-gengxin 140
+gengxin 141
 genju 50
 gensui 1
 gequ 150
