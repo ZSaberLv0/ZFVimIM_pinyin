@@ -1079,7 +1079,7 @@ qiangzhi 8
 qianhou 1
 qianmian 1
 qianru 2
-qianyi 7
+qianyi 8
 qianzai 19
 qici 2
 qidai 1
