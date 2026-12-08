@@ -1068,7 +1068,7 @@ pu 1
 putong 27
 qi 10 3
 qia 1
-qian 22
+qian 23
 qianduan 5
 qianfang 1
 qiang 2
@@ -1464,6 +1464,7 @@ weizhi 45 2
 wen 7
 wenan 6
 wenben 24
+wenda 1
 wendang 12
 wending 4
 wendingxing 31
