@@ -1174,7 +1174,7 @@ ruanyingjian 2
 ruguo 21
 ruhe 157
 rui 2
-rukou 9
+rukou 10
 ruo 98 1
 ruogan 1
 ruru 1
@@ -1378,7 +1378,7 @@ ticai 1
 tice 9
 tichu 4
 tigong 25
-tihuan 34
+tihuan 35
 tijiao 5
 ting 1
 tinghao 2
