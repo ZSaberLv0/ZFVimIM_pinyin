@@ -873,7 +873,7 @@ lanjie 1
 lanya 1
 laoban 2
 lashen 2
-le 6 7
+le 7 7
 lei 17
 leiming 1
 leisi 7
