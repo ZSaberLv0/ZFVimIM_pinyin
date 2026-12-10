@@ -410,7 +410,7 @@ erxuanyi 4
 erzhe 1
 ewai 21
 ewaicanshu 1
-fa 33 1
+fa 34 1
 fabu 5
 fachu 2
 fafangan 1
@@ -1430,6 +1430,7 @@ wai 16
 waibao 1
 waibu 11
 waimao 1
+waiwang 1
 wan 6 5 3
 wancheng 18
 wanfa 46
