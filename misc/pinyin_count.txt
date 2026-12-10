@@ -416,7 +416,7 @@ fachu 2
 fafangan 1
 fagei 5
 fanduo 2
-fang 15 8 4
+fang 16 8 4
 fangan 24 1
 fangbian 3
 fangda 1
@@ -556,7 +556,7 @@ guangzhou 1
 guanjia 6
 guanjian 4
 guanka 4
-guanli 9
+guanli 10
 guanlian 11
 guanxi 3
 guanyu 3
@@ -818,7 +818,7 @@ kai 13
 kaichang 9
 kaifa 5
 kaifang 12 4
-kaiguan 10
+kaiguan 11
 kaiji 9
 kailang 2
 kaiqi 34
@@ -1394,7 +1394,7 @@ tong 15 2
 tongbu 28
 tongchang 19
 tongdian 2 2
-tongguo 78
+tongguo 79
 tongji 10
 tongli 1
 tonglu 2
@@ -1589,7 +1589,7 @@ xinzengxinzeng 1
 xinzengzhichi 1
 xiong 1
 xishu 1
-xitong 39
+xitong 40
 xiu 8 1
 xiufu 100
 xiugai 67
@@ -1868,7 +1868,7 @@ zhikong 17
 zhilei 2
 zhilian 1
 zhiling 3
-zhineng 8 3
+zhineng 8 4
 zhiqian 29
 zhishao 3
 zhishi 1 1
