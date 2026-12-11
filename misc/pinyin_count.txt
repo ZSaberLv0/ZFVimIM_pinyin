@@ -1498,7 +1498,7 @@ wuxian 1
 wuxiao 14
 wuxu 6
 wuyiyi 4
-wuyong 1 1
+wuyong 2 2
 xi 6 1
 xia 100
 xiaci 4
@@ -1645,7 +1645,7 @@ yiban 3
 yibian 4
 yibu 2
 yichang 28
-yichu 1
+yichu 2
 yichuan 1
 yici 26
 yida 2
@@ -1947,7 +1947,7 @@ zishen 5
 zixing 8
 zixun 3
 ziyou 1 2
-ziyuan 24
+ziyuan 25
 zizhu 27 7
 zong 9
 zongjie 22
