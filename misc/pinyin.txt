@@ -4344,7 +4344,7 @@ shijuan 试卷
 shijue 视觉
 shijun 石军
 shike 时刻
-shikong 时空
+shikong 时空 失控
 shilai 时来
 shili 示例 实例 实力 失利
 shilihua 实例化
