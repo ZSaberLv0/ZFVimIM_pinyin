@@ -74,7 +74,7 @@ bianyi 9
 biao 1 2
 biaodashi 5
 biaomian 1
-biaoqian 12
+biaoqian 13
 biaoqing 3 4
 biaoshi 22 1
 biaoti 2
