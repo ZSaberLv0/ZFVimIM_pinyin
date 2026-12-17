@@ -797,7 +797,7 @@ jishi 3 3 2
 jishu 12
 jishuzhan 1
 jisuan 8
-jiu 31 15 9 3
+jiu 32 15 9 3
 jiuban 5
 jiuhui 3
 jiushi 2
@@ -1576,7 +1576,7 @@ xieyi 82
 xiha 1
 xihuan 2
 xijie 25
-xin 42
+xin 43
 xinban 5
 xinbanben 8
 xing 32 6
