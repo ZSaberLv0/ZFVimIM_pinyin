@@ -319,7 +319,7 @@ dezhi 5
 di 11 3 1
 dian 48 1 1
 diange 40
-diangeping 95
+diangeping 96
 dianji 16
 diannao 1
 dianshi 4
@@ -842,7 +842,7 @@ kedu 2
 keduxing 1
 kehu 1
 kejian 2
-keneng 80
+keneng 81
 keng 3
 kexing 1
 kexingxing 1
@@ -1037,7 +1037,7 @@ paibi 1
 paibipaidui 1
 paibu 7
 paicha 13
-paidui 174
+paidui 175
 paihang 1
 pailie 1
 paiqi 1
@@ -1185,7 +1185,7 @@ ruanyingjian 2
 ruguo 21
 ruhe 157
 rui 2
-rukou 14
+rukou 15
 ruo 99 1
 ruogan 1
 ruru 1
@@ -1494,7 +1494,7 @@ wenzi 9
 wo 5
 wom 17
 wsm 3
-wu 56 3
+wu 57 3
 wubuneng 1
 wudou 1
 wufa 49 1
