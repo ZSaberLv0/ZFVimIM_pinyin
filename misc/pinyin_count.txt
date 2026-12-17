@@ -248,7 +248,7 @@ chuping 17 2
 chuqi 1
 chushi 4
 chushihua 5
-chuxian 49
+chuxian 50
 chuzhong 1
 ci 36 2 1
 cichu 2
@@ -320,7 +320,7 @@ di 11 3 1
 dian 48 1 1
 diange 40
 diangeping 95
-dianji 15
+dianji 16
 diannao 1
 dianshi 4
 dianshiping 49
@@ -432,6 +432,7 @@ fanhuizhi 3
 fanshe 4
 fanwei 6
 fanyi 3
+fanying 1
 faqi 57
 fasheng 6
 fasong 38
@@ -645,7 +646,7 @@ huansuan 1
 huchi 1
 hudong 95
 huhuan 1
-hui 122 2 1
+hui 123 2 1
 huiche 2
 huida 2
 huidao 1
@@ -841,7 +842,7 @@ kedu 2
 keduxing 1
 kehu 1
 kejian 2
-keneng 78
+keneng 80
 keng 3
 kexing 1
 kexingxing 1
@@ -1036,7 +1037,7 @@ paibi 1
 paibipaidui 1
 paibu 7
 paicha 13
-paidui 173
+paidui 174
 paihang 1
 pailie 1
 paiqi 1
@@ -1184,7 +1185,7 @@ ruanyingjian 2
 ruguo 21
 ruhe 157
 rui 2
-rukou 13
+rukou 14
 ruo 99 1
 ruogan 1
 ruru 1
@@ -1493,7 +1494,7 @@ wenzi 9
 wo 5
 wom 17
 wsm 3
-wu 55 3
+wu 56 3
 wubuneng 1
 wudou 1
 wufa 49 1
