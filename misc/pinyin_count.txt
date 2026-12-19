@@ -1020,7 +1020,7 @@ ni 54
 nian 3
 nicheng 2
 nide 7
-nihao 25
+nihao 26
 niming 1
 nin 9
 nishi 6
