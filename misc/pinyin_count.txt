@@ -358,7 +358,7 @@ diyici 3
 diyige 11
 diyiji 1
 dizhi 18
-donggan 4
+donggan 5
 donghua 11
 dongman 1
 dongtai 4
@@ -1180,7 +1180,7 @@ rongcuo 25
 rongru 1
 rongyi 5
 rou 2 1
-rouhe 2
+rouhe 3
 rouruo 1
 ru 12 2
 ruan 7
