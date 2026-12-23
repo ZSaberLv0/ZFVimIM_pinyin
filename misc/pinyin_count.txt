@@ -316,7 +316,7 @@ dengdeng 3
 dengguang 83
 dengji 2
 dengjia 1
-dengkong 29
+dengkong 30
 dezhi 5
 di 11 3 1
 dian 48 1 1
@@ -387,7 +387,7 @@ duixiang 20
 duiying 59
 duiyu 39
 duli 11
-duo 31
+duo 32
 duoci 2
 duoge 34
 duojiu 1
@@ -1049,7 +1049,7 @@ pei 6 1
 peihe 4
 peipeizhi 1
 peitao 1
-peizhi 378
+peizhi 379
 peng 2
 pengdao 7
 pengpengche 1
@@ -1073,7 +1073,7 @@ pingmu 31
 pingtai 6
 pinjie 3
 pinlv 3
-pinpai 3
+pinpai 4
 pinshan 3
 pipei 71
 po 1
