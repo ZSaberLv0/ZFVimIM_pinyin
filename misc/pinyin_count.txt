@@ -50,7 +50,7 @@ beizhu 27
 ben 31
 benchang 1
 benci 10
-bendi 41
+bendi 42
 bendian 4
 bengkui 7
 benji 1
@@ -928,7 +928,7 @@ liwai 1
 lu 2 2
 luan 2 2
 luewei 1
-lujing 41
+lujing 42
 lun 1
 lunli 1
 lunlilunliu 1
