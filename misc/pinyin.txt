@@ -5296,7 +5296,7 @@ xianyong 先用
 xianyou 现有
 xianyu 限于
 xianzai 现在
-xianzhi 限制
+xianzhi 限制 闲置
 xianzhu 显著
 xianzhuang 现状
 xianzu 险阻
