@@ -123,7 +123,7 @@ buke 2 3
 bukeyong 10
 buneng 15
 buquan 5
-buque 1
+buque 2
 bushi 15
 bushou 2
 bushu 1
@@ -278,7 +278,7 @@ daiyou 1
 dajia 5
 dajian 1
 dakai 25
-dan 61 21
+dan 63 21
 danchun 1
 dandu 1
 dang 7 7
@@ -321,7 +321,7 @@ dezhi 5
 di 11 3 1
 dian 48 1 1
 diange 40
-diangeping 101
+diangeping 102
 dianji 16
 diannao 1
 dianshi 4
@@ -339,7 +339,7 @@ diejia 7
 dier 3
 difang 2
 digui 10
-ding 18 2
+ding 19 2
 dingbu 7
 dingceng 1
 dingdan 4
@@ -871,7 +871,7 @@ kunnan 7
 kuo 1
 kuohao 2
 kuozhan 1
-ky 109
+ky 110
 kyi 1
 l 31
 la 2 1
@@ -1122,7 +1122,7 @@ qingwu 4
 qipao 5
 qiqita 1
 qiqizhong 1
-qita 54 1
+qita 55 1
 qiu 5 1 1
 qiwang 21
 qiyong 35 14
@@ -1257,7 +1257,7 @@ shibie 65
 shichang 13 2
 shidian 5
 shiduan 7
-shifou 144
+shifou 145
 shigong 7
 shih 3
 shihe 3
@@ -1284,7 +1284,7 @@ shixu 2 3
 shiyan 2
 shiyanshi 1
 shiyi 9
-shiyong 167
+shiyong 168
 shizhi 2
 shou 21 2 2
 shoubi 1
@@ -1649,7 +1649,7 @@ yehui 4
 yemian 57
 yeneng 2
 yeshi 1
-yewu 59
+yewu 60
 yewufang 1
 yeyao 1
 yeyewu 2
@@ -1846,7 +1846,7 @@ zhendong 1
 zhendui 2
 zheng 3
 zhengce 5
-zhengchang 49
+zhengchang 51
 zhengfan 1
 zhengge 2
 zhenghe 3
