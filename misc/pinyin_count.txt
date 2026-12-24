@@ -119,7 +119,7 @@ bujian 2
 bujin 1
 buju 1
 bukao 1
-buke 2 3
+buke 3 4
 bukeyong 10
 buneng 15
 buquan 5
@@ -248,7 +248,7 @@ chuping 17 2
 chuqi 1
 chushi 4
 chushihua 5
-chuxian 50
+chuxian 51
 chuzhong 1
 ci 36 2 1
 cichu 2
@@ -263,7 +263,7 @@ cunzai 42
 cuo 4
 cuoluan 2
 cuowu 27
-d 1313
+d 1314
 da 45 2 3
 dabao 6
 dacheng 5
@@ -1491,7 +1491,7 @@ wenjian 152
 wenjianjia 5
 wenjianming 2
 wenrou 1
-wenti 155
+wenti 156
 wenwenti 2
 wenzhang 6
 wenzi 9
@@ -1801,6 +1801,7 @@ yuni 6
 yunxing 20
 yunxu 10
 yunying 21
+yuqi 1
 yushe 2
 yuyan 18 2 1
 yuyin 17
