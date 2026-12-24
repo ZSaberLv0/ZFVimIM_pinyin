@@ -131,7 +131,7 @@ butian 4
 butong 42
 buwei 7
 buxing 1
-buxuyao 7
+buxuyao 8
 buyao 42
 buyiding 3
 buying 18
@@ -321,7 +321,7 @@ dezhi 5
 di 11 3 1
 dian 48 1 1
 diange 40
-diangeping 100
+diangeping 101
 dianji 16
 diannao 1
 dianshi 4
@@ -773,7 +773,7 @@ jiner 2
 jing 4 2
 jingfei 1
 jinggao 1
-jingguo 2
+jingguo 3
 jingjian 2
 jingmo 2
 jingqing 1
@@ -1039,7 +1039,7 @@ paibi 1
 paibipaidui 1
 paibu 7
 paicha 16
-paidui 180
+paidui 182
 paihang 1
 pailie 1
 paiqi 1
@@ -1098,7 +1098,7 @@ qianyi 9
 qianzai 20
 qici 2
 qidai 1
-qidong 108
+qidong 109
 qie 39 21
 qiege 44
 qiegeqie 1
@@ -1189,7 +1189,7 @@ ruanyingjian 2
 ruguo 21
 ruhe 157
 rui 2
-rukou 16
+rukou 17
 ruo 100 1
 ruogan 1
 ruru 1
@@ -1868,7 +1868,7 @@ zhezhebian 1
 zhezhezhong 1
 zhezhong 10
 zhi 111 39 3
-zhichi 331
+zhichi 332
 zhichu 1 1
 zhida 1
 zhidao 9
@@ -1878,7 +1878,7 @@ zhihe 1
 zhihou 20
 zhihui 2
 zhijian 3
-zhijie 42
+zhijie 43
 zhijizhijie 1
 zhikong 17
 zhilei 2
@@ -1911,6 +1911,7 @@ zhongtu 2
 zhongwen 3
 zhongxin 5 1
 zhongyang 1
+zhongzhuan 1
 zhou 9
 zhouqi 10
 zhu 33 6 1
