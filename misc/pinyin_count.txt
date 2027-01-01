@@ -1425,7 +1425,7 @@ touchu 2
 touchuan 10
 touming 5
 toutou 1
-touxiang 5
+touxiang 6
 tu 55
 tuandui 1
 tubiao 13
