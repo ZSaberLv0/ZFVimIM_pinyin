@@ -418,6 +418,7 @@ fabu 5
 fachu 2
 fafangan 1
 fagei 5
+fan 1
 fanduo 2
 fang 17 8 4
 fangan 27 1
@@ -1686,7 +1687,7 @@ yinci 4
 yindao 16
 yinei 2
 yinfa 2
-ying 10 11
+ying 12 10
 yingdui 2
 yinggai 5
 yingjian 4
